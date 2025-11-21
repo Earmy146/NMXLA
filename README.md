@@ -91,7 +91,7 @@ image_processing_project/
 ## 🚀 Cài đặt
 
 ### Yêu cầu hệ thống
-- Python 3.7 trở lên
+- Python 3.12x trở lên
 - pip
 
 ### Bước 1: Clone hoặc tải project
